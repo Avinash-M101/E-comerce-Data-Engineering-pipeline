@@ -1,0 +1,24 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Environment variables and secrets
+.env
+*.key
+
+# Dataset files
+data/*.csv
+data/*.parquet
+
+# Logs
+*.log
+
+# Mac system files
+.DS_Store
+
+# IDE settings
+.vscode/
