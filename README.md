@@ -14,7 +14,7 @@ The pipeline processes raw e-commerce data and transforms it into structured dat
 - Store processed data in the Silver layer.
 - Create analytical tables using SQL in the Gold layer.
 - Orchestrate pipeline tasks using Apache Airflow.
-- Perform data quality checks and testing.
+- Perform data quality checks and testing on data.
 
 ## Technology Stack
 
