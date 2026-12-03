@@ -52,4 +52,26 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 ## Project Status
 
-Currently in the initial setup phase.
+Data Ingestion and Exploration Phase.
+
+## Daily Progress
+
+## Day 2 – Data Ingestion and Bronze Layer
+
+### Tasks Completed
+- Downloaded the Brazilian E-Commerce Public Dataset by Olist.
+- Uploaded all 9 CSV files to Databricks.
+- Created a Unity Catalog Volume named `ecommerce_raw`.
+- Accessed raw CSV files using PySpark.
+- Loaded all 9 datasets into separate PySpark DataFrames.
+- Explored the Orders dataset.
+- Checked schema, NULL values and duplicate records.
+- Verified record counts of all datasets.
+
+### Technologies Used
+- Python
+- PySpark
+- Databricks
+- Unity Catalog Volumes
+- CSV
+- Medallion Architecture
