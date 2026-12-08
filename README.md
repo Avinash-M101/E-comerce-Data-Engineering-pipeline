@@ -75,3 +75,84 @@ Data Ingestion and Exploration Phase.
 - Unity Catalog Volumes
 - CSV
 - Medallion Architecture
+
+## Day 3: Bronze Layer Implementation
+
+### Objective
+Implemented the Bronze Layer to store raw e-commerce datasets in Delta format using Databricks and PySpark.
+
+### Tasks Completed
+
+- Created the Bronze Layer directory in Databricks Volumes.
+- Loaded all 9 CSV datasets from the raw data folder.
+- Used Python dictionaries and loops to manage multiple datasets.
+- Read CSV files into PySpark DataFrames.
+- Added ingestion_timestamp to track when data was ingested.
+- Added source_file to maintain source file information.
+- Stored all 9 datasets in Delta format in the Bronze Layer.
+- Verified the saved Bronze datasets by reading them back.
+
+### Key Learnings
+
+- PySpark DataFrames
+- Python Dictionaries and Loops
+- Data Ingestion
+- Metadata Columns
+- Delta Lake
+- Bronze Layer Implementation
+
+### Status
+**Day 3: Completed**
+
+---
+
+## Day 4: Silver Layer Implementation
+
+### Objective
+Implemented the Silver Layer to perform data quality checks, identify data issues, and store validated datasets using PySpark and Delta Lake.
+
+### Tasks Completed
+
+- Loaded all 9 datasets from the Bronze Layer.
+- Inspected dataset schemas, columns, and sample records.
+- Checked NULL values across all datasets.
+- Identified exact duplicate records.
+- Checked duplicate identifiers wherever applicable.
+- Checked empty strings in string columns.
+- Preserved meaningful NULL values instead of removing valid records.
+- Removed exact duplicate records from the Geolocation dataset.
+- Identified and corrected CSV parsing issues in the Order Reviews dataset.
+- Saved the corrected Order Reviews dataset separately in the Bronze Layer.
+- Saved all 9 datasets in the Silver Layer using Delta format.
+- Verified Silver datasets by comparing original and saved record counts.
+
+### Silver Layer Datasets
+
+1. Customers
+2. Orders
+3. Order Items
+4. Order Payments
+5. Order Reviews
+6. Products
+7. Sellers
+8. Geolocation
+9. Category Translation
+
+### Key Learnings
+
+- Data Quality Checks
+- NULL Value Handling
+- Duplicate Detection and Removal
+- PySpark DataFrame Operations
+- Delta Lake
+- Bronze-to-Silver Data Transformation
+- Data Validation and Verification
+
+### Status
+**Day 4: Completed**
+
+---
+
+## Next Steps
+
+**Day 5: Gold Layer Implementation**
